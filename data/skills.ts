@@ -1,104 +1,155 @@
+import type { SkillGroup } from '@/types/portfolio'
+
 export const skillGroups = [
   {
-    id: 'frontend',
-    label: 'Frontend Technologies',
+    id: "primary",
+    label: "Primary Skills",
     skills: [
-      'JavaScript (ES6+)',
-      'TypeScript',
-      'React.js',
-      'Next.js',
-      'HTML5',
-      'CSS3',
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "React.js",
+      "Next.js",
+      "Tailwind CSS",
+      "Redux Toolkit",
+      "TanStack Query"
     ],
+    category: "core"
   },
   {
-    id: 'nextjs',
-    label: 'Next.js Features',
+    id: "frontend",
+    label: "Frontend Technologies",
     skills: [
-      'App Router',
-      'SSR',
-      'SSG',
-      'ISR',
-      'Server Components',
-      'File-Based Routing',
-      'Dynamic Routing',
-      'Layouts',
-      'Metadata API',
-      'Image Optimization'
-    ]
+      "HTML5",
+      "CSS3",
+      "JavaScript",
+      "TypeScript",
+      "React.js",
+      "Next.js"
+    ],
+    category: "core"
   },
   {
-    id: 'state',
-    label: 'State Management',
+    id: "nextjs",
+    label: "Next.js Features",
     skills: [
-      'Redux Toolkit',
-      'React Query (TanStack Query)',
+      "App Router",
+      "Server Components",
+      "Client Components",
+      "Server Actions",
+      "Server-Side Rendering",
+      "Static Site Generation",
+      "Incremental Static Regeneration",
+      "Dynamic Routing",
+      "Parallel Routing",
+      "Nested Layouts",
+      "Metadata API",
+      "Image Optimization"
     ],
+    category: "core"
   },
   {
-    id: 'forms',
-    label: 'Forms & Validation',
+    id: "state",
+    label: "State Management and Data Fetching",
     skills: [
-      'Formik',
-      'Yup',
-      'React Hook Form',
+      "Redux Toolkit",
+      "TanStack Query (React Query)",
+      "Context API",
+      "Zustand"
     ],
+    category: "core"
   },
   {
-    id: 'ui',
-    label: 'UI Libraries & Styling',
+    id: "forms",
+    label: "Forms and Validation",
     skills: [
-      'Ant Design',
-      'Tailwind CSS',
-      'GSAP',
-      'Swiper.js',
-      'React Icons',
-      'Responsive Design',
+      "Formik",
+      "Yup",
+      "React Hook Form",
+      "Dynamic Forms",
+      "Multi-Step Forms",
+      "Conditional Validation"
     ],
+    category: "core"
   },
-
   {
-    id: 'backend',
-    label: 'Backend & APIs',
+    id: "styling",
+    label: "UI Libraries and Styling",
     skills: [
-      'Node.js',
-      'Express.js',
-      'REST API Design',
+      "Tailwind CSS",
+      "Ant Design",
+      "shadcn/ui",
+      "Responsive Design",
+      "Reusable UI Components"
     ],
+    category: "core"
   },
-
   {
-    id: 'databases',
-    label: 'Databases',
+    id: "animation",
+    label: "Animation and Data Visualization",
     skills: [
-      'MongoDB',
-      'MySQL',
-      'PostgreSQL',
+      "GSAP",
+      "ScrollTrigger",
+      "Rive",
+      "Swiper.js",
+      "Highcharts",
+      "Chart.js"
     ],
+    category: "core"
   },
-
   {
-    id: 'performance',
-    label: 'Performance Optimization',
+    id: "performance",
+    label: "Performance Optimization",
     skills: [
-      'Code Splitting',
-      'Lazy Loading',
-      'Dynamic Imports',
-      'React.memo',
-      'useMemo',
-      'useCallback',
+      "Code Splitting",
+      "Lazy Loading",
+      "Dynamic Imports",
+      "React.memo",
+      "useMemo",
+      "useCallback",
+      "Debouncing",
+      "Query Caching"
     ],
+    category: "core"
   },
-
   {
-    id: 'tools',
-    label: 'Tools & Process',
+    id: "api",
+    label: "API Integration",
     skills: [
-      'Git',
-      'Jira',
-      'VS Code',
-      'Agile',
-      'Scrum',
+      "REST APIs",
+      "API Integration",
+      "Centralized Error Handling",
+      "Server-Side Pagination",
+      "AWS S3 File Integration"
     ],
+    category: "core"
   },
-];
+  {
+    id: "backend",
+    label: "Backend and Database Fundamentals",
+    skills: [
+      "Node.js Fundamentals",
+      "Express.js Fundamentals",
+      "MongoDB Data Modeling",
+      "MySQL Fundamentals",
+      "PostgreSQL Fundamentals",
+      "REST API Design"
+    ],
+    category: "learning"
+  },
+  {
+    id: "tools",
+    label: "Tools and Development Workflow",
+    skills: [
+      "Git",
+      "GitHub",
+      "Bitbucket",
+      "Postman",
+      "Swagger",
+      "Jira",
+      "VS Code",
+      "Agile",
+      "Scrum"
+    ],
+    category: "core"
+  }
+] satisfies SkillGroup[]

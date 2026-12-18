@@ -1,131 +1,106 @@
-export interface ExperienceItem {
-  id: string;
-  role: string;
-  company: string;
-  location: string;
-  period: string;
-  current?: boolean;
-  bullets: { text: string; metric?: string }[];
-}
+import type { Experience } from '@/types/portfolio'
 
-export const experience: ExperienceItem[] = [
+export const experience = [
   {
-    id: 'cloudrevel',
-    role: 'Software Engineer',
-    company: 'Cloudrevel Innovation Pvt Ltd',
-    location: 'Chennai',
-    period: 'March 2025 — Present',
+    id: "cloudrevel",
+    company: "Cloudrevel Innovation Pvt Ltd",
+    role: "Software Engineer",
+    location: "Chennai, India",
+    startDate: "March 2025",
+    endDate: "Present",
+    period: "March 2025 – Present",
     current: true,
+    description: "Developing enterprise web applications and interactive product websites using React.js, Next.js and TypeScript as part of a four-member team.",
     bullets: [
       {
-        text: 'Architected Next.js (SSR/SSG) frontend modules for a full-scale ATS platform, improving initial page load performance and SEO visibility across active job requisitions.',
-        metric: '500+ requisitions',
+        text: "Contributed to building two enterprise applications from scratch using Next.js App Router, React.js and TypeScript."
       },
       {
-        text: 'Built recruiter dashboards, multi-stage candidate pipelines, and role-based interview workflows, consolidating the entire hiring lifecycle into one UI.',
+        text: "Developed HR/Admin and Employee portals for My People, a production HRMS serving 400 users."
       },
       {
-        text: 'Integrated React Query for API caching, background refetching, and optimistic updates, cutting redundant network requests and standardising error state handling across the platform.',
-        metric: '~40% fewer requests',
+        text: "Contributed to frontend development across the complete recruitment lifecycle for MyRecruit."
       },
       {
-        text: 'Designed dynamic forms with 30+ conditional fields, multi-step validation, and real-time state sync — handling complex recruiter inputs without performance degradation.',
-        metric: '30+ conditional fields',
+        text: "Built reusable and configurable UI components using Ant Design, Tailwind CSS and TypeScript."
       },
       {
-        text: 'Applied React.memo, useMemo, and useCallback to eliminate unnecessary re-renders in data-heavy dashboard components; used lazy loading and dynamic imports to reduce JS bundle size.',
+        text: "Developed dynamic forms with conditional fields, multi-step validation and reusable validation schemas using Formik and Yup."
       },
+      {
+        text: "Implemented reusable data tables with server-side pagination, filtering, sorting and debounced search."
+      },
+      {
+        text: "Integrated REST APIs and TanStack Query for data fetching, caching and centralized error handling."
+      },
+      {
+        text: "Worked with Next.js Server Components, Client Components, Server Actions, dynamic routes, parallel routes and nested layouts."
+      },
+      {
+        text: "Optimized frontend performance using React memoization, lazy loading, code splitting and dynamic imports."
+      },
+      {
+        text: "Implemented document uploads, PDF previews and AWS S3 integrations."
+      },
+      {
+        text: "Developed interactive dashboards and data visualization components using Highcharts and Chart.js."
+      },
+      {
+        text: "Developed responsive marketing experiences using GSAP, ScrollTrigger, Rive and Swiper.js."
+      },
+      {
+        text: "Investigated and resolved production bugs and cross-browser compatibility issues."
+      }
     ],
-  },
-  {
-    id: 'tcs',
-    role: 'System Engineer',
-    company: 'Tata Consultancy Services (TCS)',
-    location: 'Mumbai',
-    period: 'March 2022 — January 2025',
-    bullets: [
-      {
-        text: 'Automated UI-driven workflows for enterprise clients, contributing to a measurable increase in operational efficiency validated across sprint reviews and stakeholder sign-offs.',
-        metric: '30% efficiency gain',
-      },
-      {
-        text: 'Developed and maintained large-scale React.js applications with Redux Toolkit, handling async workflows and structured global state across multi-module projects over 6+ release cycles.',
-        metric: '6+ release cycles',
-      },
-      {
-        text: 'Built reusable component libraries that reduced code duplication, cutting new-feature development time and accelerating team onboarding.',
-        metric: '~35% less duplication',
-      },
-      {
-        text: 'Optimized React rendering performance by refactoring inefficient component trees, introducing memoisation patterns, and improving load times across critical user journeys.',
-      },
-    ],
-  },
-];
-
-export const education = {
-  degree: 'Bachelor of Technology (B.Tech)',
-  school: "KIT's Autonomous College of Engineering, Kolhapur",
-  period: 'June 2021',
-};
-
-export interface ProjectItem {
-  id: string;
-  title: string;
-  period: string;
-  description: string;
-  technologies: string[];
-  bullets: string[];
-}
-
-export const projects: ProjectItem[] = [
-  {
-    id: 'myrecruit',
-    title: 'MyRecruit - Applicant Tracking System (ATS)',
-    period: '2025 - Present',
-    description:
-      'Enterprise recruitment platform that streamlines hiring by managing job postings, candidates, interview workflows, and recruiter operations in a single application.',
     technologies: [
-      'Next.js',
-      'React',
-      'TypeScript',
-      'Ant Design',
-      'React Query',
-      'Tailwind CSS',
-      'REST APIs',
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "Redux Toolkit",
+      "TanStack Query",
+      "Context API",
+      "Tailwind CSS",
+      "Ant Design",
+      "Formik",
+      "Yup",
+      "REST APIs",
+      "AWS S3",
+      "GSAP"
     ],
-    bullets: [
-      'Built recruiter dashboards and candidate management modules for end-to-end hiring workflows.',
-      'Developed job posting, candidate tracking, interview scheduling, and hiring pipeline management features.',
-      'Integrated React Query for API caching, background refetching, and optimistic updates.',
-      'Created dynamic forms with conditional fields, multi-step validation, and real-time state synchronization.',
-      'Optimized dashboard performance using React.memo, useMemo, useCallback, lazy loading, and dynamic imports.',
-      'Implemented responsive UI components using Ant Design and Tailwind CSS for a consistent recruiter experience.',
-    ],
+    relatedProjectIds: [
+      "mypeople",
+      "myrecruit",
+      "alphage"
+    ]
   },
-
   {
-    id: 'mypeople',
-    title: 'My People - HRMS Platform',
-    period: '2025 - Present',
-    description:
-      'Human Resource Management System (HRMS) designed to manage the complete employee lifecycle from onboarding to exit.',
-    technologies: [
-      'Next.js',
-      'React',
-      'TypeScript',
-      'Ant Design',
-      'React Query',
-      'Tailwind CSS',
-      'REST APIs',
-    ],
+    id: "tcs",
+    company: "Tata Consultancy Services (TCS)",
+    role: "Assistant System Engineer",
+    location: "Mumbai, India",
+    startDate: "March 2022",
+    endDate: "January 2025",
+    period: "March 2022 – January 2025",
+    current: false,
+    description: "Developed and maintained the React.js frontend for a telecom order management system covering broadband and voice services.",
     bullets: [
-      'Developed employee management modules for maintaining workforce records and organizational data.',
-      'Built responsive HR dashboards for employee information and administrative workflows.',
-      'Implemented reusable UI components and scalable frontend architecture for HR operations.',
-      'Integrated backend APIs to manage employee data, workflows, and system configurations.',
-      'Created form-driven workflows with validation and real-time updates for employee-related processes.',
-      'Collaborated with backend and product teams to deliver production-ready HRMS features.',
+      { text: "Worked on interfaces for new connections, plan changes, transfers, service suspensions and resumptions." },
+      { text: "Built reusable React components for service order screens." },
+      { text: "Used Redux Toolkit to manage shared application state and asynchronous updates across modules." },
+      { text: "Refactored React components and used memoization to reduce unnecessary renders." }
     ],
-  },
-];
+    technologies: [
+      "React.js",
+      "Redux Toolkit",
+      "Reusable UI Components",
+      "State Management",
+      "Asynchronous Workflows",
+      "React Memoization",
+      "Performance Optimization"
+    ],
+    relatedProjectIds: []
+  }
+] satisfies Experience[]
+
+export const currentJob = experience[0]
